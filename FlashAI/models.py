@@ -9,7 +9,7 @@ class Category(models.Model):
 
 
 class Flashcard(models.Model):
-    user = models.ForeignKey(User, on_delete=models.CASCADE)
+    #user = models.ForeignKey(User, on_delete=models.CASCADE)
     question = models.CharField(max_length=255)
     answer = models.TextField()
     category = models.ForeignKey(Category, on_delete=models.CASCADE)
